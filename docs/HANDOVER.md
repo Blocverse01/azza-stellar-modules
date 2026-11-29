@@ -12,7 +12,7 @@ docs, and lists configuration by name only. It contains no secrets.
 5. `docs/RUNBOOK-payouts.md`: operating GBP payouts with the Stellar to Base leg.
 6. Original engineering docs: `docs/blend-v2-integration-guide.md`,
    `docs/blend-integration-plan.md`, `docs/azza-savings-user-journey.md`,
-   `docs/savings/testnet-e2e.md`, `docs/treasury-recon/*`.
+   `docs/savings/testnet-e2e.md`.
 
 ## 2. Module map
 

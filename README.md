@@ -26,12 +26,12 @@ monorepo (WhatsApp bot, other payout rails, shared runtime) is not here.
 | GBP payouts through Nuvion | `src/fx/nuvion/**`, `src/fx/fiat-payout/provider-execution/executors/NuvionExecutor.ts` | – |
 | Cross-border session keying | `src/fx/cross-border/**` | #376 |
 | Provider routing, health score, circuit breaker, low-liquidity parking | `src/fx/fiat-payout/provider-router/*`, `src/fx/fiat-payout/low-liquidity/**`, `src/app/alerts/liquidity*.ts` | – |
-| Treasury reconciliation | `src/fx/treasury-recon/**`, `drizzle/0069`–`0070`, `docs/treasury-recon/**` | – |
+| Treasury reconciliation | `src/fx/treasury-recon/**`, `drizzle/0069`–`0070` | – |
 | Handover docs | `docs/ARCHITECTURE.md`, `docs/RUNBOOK-savings.md`, `docs/RUNBOOK-payouts.md`, `docs/ALERTS.md`, `docs/HANDOVER.md` | written for this extract |
 
 Existing engineering docs from the monorepo are kept as they were:
 `docs/blend-v2-integration-guide.md`, `docs/blend-integration-plan.md`,
-`docs/azza-savings-user-journey.md`, `docs/savings/testnet-e2e.md`, `docs/treasury-recon/*`.
+`docs/azza-savings-user-journey.md`, `docs/savings/testnet-e2e.md`.
 
 Start with `docs/HANDOVER.md`.
 
