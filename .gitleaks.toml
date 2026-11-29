@@ -1,0 +1,18 @@
+# Extends the default gitleaks rules. The allowlisted values are dummy test
+# fixtures, not credentials:
+#  - sealedDetails.test.ts uses the literal hex patterns 0123456789abcdef... and fedcba98...
+#  - treasury-recon tests use idempotency keys such as "caf_success" and "palmpay_doub..."
+#  - master-wallet-clients.ts matched only on the variable name "masterWalletApiConfig";
+#    all values in it read from env or are placeholders.
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Dummy test fixtures and a variable-name false positive"
+regexTarget = "line"
+regexes = [
+  '''0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef''',
+  '''fedcba9876543210fedcba9876543210fedcba9876543210fedcba9876543210''',
+  '''(baseIdempotentKey|idempotencyKey|idempotentKey)\s*[:=]\s*'[A-Za-z0-9_:-]+'?''',
+  '''export const masterWalletApiConfig =''',
+]
